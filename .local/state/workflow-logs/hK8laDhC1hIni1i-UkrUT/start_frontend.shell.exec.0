@@ -1,0 +1,57 @@
+Starting project at /home/runner/workspace
+React Compiler enabled
+Metro is running in CI mode, reloads are disabled. Remove CI=true to enable watch mode.
+Starting Metro Bundler
+The following packages should be updated for best compatibility with the installed expo version:
+  react-native-keyboard-controller@1.20.7 - expected version: 1.18.5
+Your project may not work correctly until you install the expected versions of the packages.
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Android node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  2.7% ( 25/151)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  5.7% ( 77/322)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 13.8% (148/398)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 16.9% (193/469)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓░░░░░░░░░░░░░ 23.2% (266/552)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓░░░░░░░░░░░ 34.0% (383/657)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓░░░░░░░░░░░ 34.0% (436/756)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓░░░░░░░░░░░ 34.0% (461/885)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓░░░░░░░░░░░ 34.0% (548/980)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓░░░░░░░░░░ 40.6% ( 654/1027)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 44.2% ( 701/1055)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 45.4% ( 758/1125)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 45.4% ( 824/1231)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 46.4% ( 901/1323)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 53.6% (1012/1382)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 61.7% (1103/1404)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 62.5% (1169/1479)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 62.5% (1251/1596)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 66.2% (1328/1632)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 68.8% (1380/1664)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 68.8% (1382/1666)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 69.8% (1409/1686)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 78.2% (1524/1723)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 87.2% (1686/1806)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 91.3% (1804/1888)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 92.7% (1876/1948)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 96.5% (1976/2011)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.6% (2074/2078)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.7% (2075/2078)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.8% (2077/2079)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (2078/2079)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (2079/2079)
+[80D[1A[0JAndroid Bundled 4005ms node_modules/expo-router/entry.js (2079 modules)
+Android node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (2079/2079)
+[80D[1A[0J LOG  Push notifications disabled in Expo Go (SDK 53+)
+ WARN  [expo-av]: Expo AV has been deprecated and will be removed in SDK 54. Use the `expo-audio` and `expo-video` packages to replace the required functionality.
+ WARN  navigationBarColor value is ignored when using react-native-edge-to-edge
+ LOG  [Network] Loading downline for uniqueId: DE02
+ LOG  [Network] Downline loaded: 0 members
+ LOG  [Network] Loading downline for uniqueId: DE02
+ LOG  [Network] Downline loaded: 0 members
+ LOG  [Network] Loading downline for uniqueId: DE02
+ LOG  [Network] Downline loaded: 0 members
+ LOG  [Network] Loading downline for uniqueId: DE02
+ LOG  [Network] Downline loaded: 0 members
+ LOG  [Network] Loading downline for uniqueId: DE03
+ LOG  [Network] Downline loaded: 0 members

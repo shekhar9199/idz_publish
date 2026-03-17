@@ -1,0 +1,72 @@
+Starting project at /home/runner/workspace
+React Compiler enabled
+Metro is running in CI mode, reloads are disabled. Remove CI=true to enable watch mode.
+Starting Metro Bundler
+The following packages should be updated for best compatibility with the installed expo version:
+  react-native-keyboard-controller@1.20.7 - expected version: 1.18.5
+Your project may not work correctly until you install the expected versions of the packages.
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Android node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓░░░░░░░░░░░░░░░ 10.2% ( 8/25)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 13.3% (23/63)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 13.3% ( 52/204)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 13.3% ( 63/212)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 13.3% ( 64/212)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 13.3% (115/315)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 17.0% (176/427)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓░░░░░░░░░░░░░ 19.0% (212/486)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓░░░░░░░░░░░░░ 19.2% (213/486)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓░░░░░░░░░░░░ 25.8% (293/577)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓░░░░░░░░░░░░ 30.3% (383/696)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓░░░░░░░░░░░░ 30.3% (393/732)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓░░░░░░░░░░ 37.7% (471/767)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓░░░░░░░░░░ 41.1% (498/777)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 50.6% (579/814)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 58.0% (625/821)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 58.0% (714/945)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 58.0% ( 728/1031)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 58.0% ( 729/1031)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 58.0% ( 774/1085)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 58.0% ( 812/1103)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 60.9% ( 905/1160)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 60.9% ( 980/1276)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 60.9% (1065/1391)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 60.9% (1086/1408)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 67.8% (1238/1503)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 74.2% (1357/1575)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 74.2% (1402/1672)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 74.2% (1436/1697)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80.9% (1570/1745)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 87.5% (1705/1823)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 93.4% (1850/1914)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 93.5% (1892/1957)
+[80D[1A[0JAndroid node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95.6% (2014/2060)
+[80D[1A[0JAndroid Bundled 4634ms node_modules/expo-router/entry.js (2060 modules)
+Android node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95.6% (2014/2060)
+[80D[1A[0J LOG  Push notifications disabled in Expo Go (SDK 53+)
+ WARN  [expo-av]: Expo AV has been deprecated and will be removed in SDK 54. Use the `expo-audio` and `expo-video` packages to replace the required functionality.
+ WARN  navigationBarColor value is ignored when using react-native-edge-to-edge
+Android node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[80D[1A[0JAndroid Bundled 116ms node_modules/expo-router/entry.js (1 module)
+ LOG  Push notifications disabled in Expo Go (SDK 53+)
+ WARN  [expo-av]: Expo AV has been deprecated and will be removed in SDK 54. Use the `expo-audio` and `expo-video` packages to replace the required functionality.
+ ERROR  [Error: Uncaught (in promise, id: 0) Error: Unable to activate keep awake] 
+
+Code: construct.js
+[0m [90m 2 |[39m [36mvar[39m setPrototypeOf [33m=[39m require([32m"./setPrototypeOf.js"[39m)[33m;[39m
+ [90m 3 |[39m [36mfunction[39m _construct(t[33m,[39m e[33m,[39m r) {
+[31m[1m>[22m[39m[90m 4 |[39m   [36mif[39m (isNativeReflectConstruct()) [36mreturn[39m [33mReflect[39m[33m.[39mconstruct[33m.[39mapply([36mnull[39m[33m,[39m arguments)[33m;[39m
+ [90m   |[39m                                                                 [31m[1m^[22m[39m
+ [90m 5 |[39m   [36mvar[39m o [33m=[39m [[36mnull[39m][33m;[39m
+ [90m 6 |[39m   o[33m.[39mpush[33m.[39mapply(o[33m,[39m e)[33m;[39m
+ [90m 7 |[39m   [36mvar[39m p [33m=[39m [36mnew[39m (t[33m.[39mbind[33m.[39mapply(t[33m,[39m o))()[33m;[39m[0m
+Call Stack
+  construct (<native>)
+  apply (<native>)
+  _construct (node_modules/@babel/runtime/helpers/construct.js:4:65)
+  Wrapper (node_modules/@babel/runtime/helpers/wrapNativeSuper.js:15:23)
+  construct (<native>)
+  _callSuper (node_modules/@babel/runtime/helpers/callSuper.js:5:108)
+  constructor (node_modules/expo-modules-core/src/errors/CodedError.ts:11:5)
+ WARN  navigationBarColor value is ignored when using react-native-edge-to-edge

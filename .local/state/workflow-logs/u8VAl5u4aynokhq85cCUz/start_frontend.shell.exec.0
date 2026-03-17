@@ -1,0 +1,77 @@
+Starting project at /home/runner/workspace
+React Compiler enabled
+Metro is running in CI mode, reloads are disabled. Remove CI=true to enable watch mode.
+Starting Metro Bundler
+The following packages should be updated for best compatibility with the installed expo version:
+  react-native-keyboard-controller@1.20.7 - expected version: 1.18.5
+Your project may not work correctly until you install the expected versions of the packages.
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Android node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[80D[1A[0JAndroid Bundled 120ms node_modules/expo-router/entry.js (1 module)
+ LOG  Push notifications disabled in Expo Go (SDK 53+)
+ WARN  [expo-av]: Expo AV has been deprecated and will be removed in SDK 54. Use the `expo-audio` and `expo-video` packages to replace the required functionality.
+ WARN  navigationBarColor value is ignored when using react-native-edge-to-edge
+ ERROR  React has detected a change in the order of Hooks called by %s. This will lead to bugs and errors if not fixed. For more information, read the Rules of Hooks: https://react.dev/link/rules-of-hooks
+
+   Previous render            Next render
+   ------------------------------------------------------
+%s   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ AdminChatScreen(./admin-chat.tsx) 1. useContext                 useContext
+2. useContext                 useContext
+3. useState                   useState
+4. useState                   useState
+5. useState                   useState
+6. useState                   useState
+7. useState                   useState
+8. useEffect                  useEffect
+9. useEffect                  useEffect
+10. undefined                 useMemo
+ 
+
+Code: admin-chat.tsx
+[0m [90m 300 |[39m   }
+ [90m 301 |[39m
+[31m[1m>[22m[39m[90m 302 |[39m   [36mconst[39m reversedMessages [33m=[39m [33mReact[39m[33m.[39museMemo(() [33m=>[39m [[33m...[39mmessages][33m.[39mreverse()[33m,[39m [messages])[33m;[39m
+ [90m     |[39m                                         [31m[1m^[22m[39m
+ [90m 303 |[39m
+ [90m 304 |[39m   [36mreturn[39m (
+ [90m 305 |[39m     [33m<[39m[33mKeyboardAvoidingView[39m[0m
+Call Stack
+  AdminChatScreen (app/admin-chat.tsx:302:41) 
+
+Code: _layout.tsx
+[0m [90m 72 |[39m     [33m<[39m[33m>[39m
+ [90m 73 |[39m       [33m<[39m[33mNotificationHandler[39m [33m/[39m[33m>[39m
+[31m[1m>[22m[39m[90m 74 |[39m       [33m<[39m[33mStack[39m
+ [90m    |[39m       [31m[1m^[22m[39m
+ [90m 75 |[39m         screenOptions[33m=[39m{{
+ [90m 76 |[39m           headerBackTitle[33m:[39m [32m"Back"[39m[33m,[39m
+ [90m 77 |[39m           contentStyle[33m:[39m { backgroundColor[33m:[39m colors[33m.[39mbackground }[33m,[39m[0m
+Call Stack
+  RootLayoutNav (app/_layout.tsx:74:7)
+  RootLayout (app/_layout.tsx:170:21)
+ ERROR  [Error: Rendered more hooks than during the previous render.] 
+
+Code: admin-chat.tsx
+[0m [90m 300 |[39m   }
+ [90m 301 |[39m
+[31m[1m>[22m[39m[90m 302 |[39m   [36mconst[39m reversedMessages [33m=[39m [33mReact[39m[33m.[39museMemo(() [33m=>[39m [[33m...[39mmessages][33m.[39mreverse()[33m,[39m [messages])[33m;[39m
+ [90m     |[39m                                         [31m[1m^[22m[39m
+ [90m 303 |[39m
+ [90m 304 |[39m   [36mreturn[39m (
+ [90m 305 |[39m     [33m<[39m[33mKeyboardAvoidingView[39m[0m
+Call Stack
+  AdminChatScreen (app/admin-chat.tsx:302:41) 
+
+Code: _layout.tsx
+[0m [90m 72 |[39m     [33m<[39m[33m>[39m
+ [90m 73 |[39m       [33m<[39m[33mNotificationHandler[39m [33m/[39m[33m>[39m
+[31m[1m>[22m[39m[90m 74 |[39m       [33m<[39m[33mStack[39m
+ [90m    |[39m       [31m[1m^[22m[39m
+ [90m 75 |[39m         screenOptions[33m=[39m{{
+ [90m 76 |[39m           headerBackTitle[33m:[39m [32m"Back"[39m[33m,[39m
+ [90m 77 |[39m           contentStyle[33m:[39m { backgroundColor[33m:[39m colors[33m.[39mbackground }[33m,[39m[0m
+Call Stack
+  RootLayoutNav (app/_layout.tsx:74:7)
+  RootLayout (app/_layout.tsx:170:21)
